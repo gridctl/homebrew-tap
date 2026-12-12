@@ -10,7 +10,7 @@ cask "gridctl" do
   name "gridctl"
   desc "Version-controlled agent setup with an MCP gateway"
   homepage "https://github.com/gridctl/gridctl"
-  version "1.0.0-rc.10"
+  version "1.0.0-rc.11"
 
   livecheck do
     skip "Auto-generated on release."
@@ -21,22 +21,22 @@ cask "gridctl" do
   on_macos do
     on_intel do
       url "https://github.com/gridctl/gridctl/releases/download/v#{version}/gridctl_#{version}_darwin_amd64.tar.gz"
-      sha256 "ee5d8ab7e9c13c36fe352d6b5c2407b65271b5f00ef8188449ef5e8ae5e70a64"
+      sha256 "0553e4ede9e1ae0f4ba3b344348e170081ab5658253b608b7855bb7f555a917d"
     end
     on_arm do
       url "https://github.com/gridctl/gridctl/releases/download/v#{version}/gridctl_#{version}_darwin_arm64.tar.gz"
-      sha256 "efd7bf52274308f9078e3bf70d66a8e79f18b60c4452531eda15b6f6f89b2815"
+      sha256 "0a9a011a23bd80d7b9270e2be116c332a3165b8a90c78f9dc72b0d3804240562"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/gridctl/gridctl/releases/download/v#{version}/gridctl_#{version}_linux_amd64.tar.gz"
-      sha256 "9cfd1c8efc2a77acde0c50e37f0dd16b2f30d62bfce48d437bf5976203506540"
+      sha256 "24120b5daa9ca2ee688bcfcfc5644f35a488408745a2ca66408864b912947b25"
     end
     on_arm do
       url "https://github.com/gridctl/gridctl/releases/download/v#{version}/gridctl_#{version}_linux_arm64.tar.gz"
-      sha256 "b2ea2fa98741202f39bb09d6340bf473bf5628c3eb56df7fde1e1b8072189fbd"
+      sha256 "81630f3d0196ce5891bae9f10ca3754dbff699d4c4182b7de46a8319c35b4c28"
     end
   end
 
